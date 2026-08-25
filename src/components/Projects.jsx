@@ -27,7 +27,7 @@ export default function Projects() {
       description: "A responsive chat application allowing users to communicate in real-time. Features include user authentication, private messaging, and chat rooms using WebSockets.",
       image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
       tags: ["React", "Firebase", "WebSockets"],
-      liveLink: "https://chat-47zu.onrender.com+",
+      liveLink: "https://chat-47zu.onrender.com",
       githubLink: "https://github.com/sankarboya",
       color: "from-violet-500 to-purple-500"
     },
