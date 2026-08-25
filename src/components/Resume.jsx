@@ -71,7 +71,7 @@ export default function Resume() {
             </div>
             <h4 className="text-2xl font-bold text-white mb-2">My Full Resume</h4>
             <p className="text-gray-400 text-sm mb-8 text-center">Available in PDF format</p>
-            <a href="/public/Boya Sankar Resume updated.pdf" download="Boya_Sankar_Resume.pdf" className="flex items-center gap-3 bg-white text-black hover:bg-gray-200 px-8 py-4 rounded-full font-bold transition-all transform hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(255,255,255,0.4)]">
+            <a href="/Boya%20Sankar%20Resume%20updated.pdf" download="Boya_Sankar_Resume.pdf" className="flex items-center gap-3 bg-white text-black hover:bg-gray-200 px-8 py-4 rounded-full font-bold transition-all transform hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(255,255,255,0.4)]">
               <Download size={20} />
               Download CV
             </a>

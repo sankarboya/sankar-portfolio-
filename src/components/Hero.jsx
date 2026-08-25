@@ -47,9 +47,8 @@ export default function Hero() {
             >
               <div className="absolute inset-0 bg-gradient-to-tr from-cyan-400 to-fuchsia-500 rounded-full animate-spin-slow opacity-70 blur-md"></div>
               <div className="absolute inset-1 bg-[#050505] rounded-full z-10 overflow-hidden border-2 border-white/10">
-                {/* User needs to replace '/profile.jpg' with their actual image path */}
                 <img 
-                  src="/public/profile.jpeg" 
+                  src="/profile.jpeg" 
                   alt="Boya Sankar" 
                   onError={(e) => { e.target.src = 'https://ui-avatars.com/api/?name=Boya+Sankar&background=random&size=256' }}
                   className="w-full h-full object-cover"
